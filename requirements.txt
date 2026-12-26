@@ -1,0 +1,10 @@
+# requirements.txt
+#
+# WHAT THIS FILE DOES
+# Lists the packages the app needs, so anyone can install them with:
+#     pip install -r requirements.txt
+#
+# Add one package per line. "requests" is what weather_api.py uses to
+# contact OpenWeather.
+
+requests

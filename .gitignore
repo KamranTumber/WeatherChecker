@@ -1,0 +1,14 @@
+config.py
+
+# Files Python creates automatically
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Files your operating system creates automatically
+.DS_Store
+Thumbs.db
+.vscode/
