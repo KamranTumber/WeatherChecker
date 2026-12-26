@@ -1,6 +1,8 @@
 # Weather App
-
+Just a little project so I understand API's in python
 Shows the current weather in the terminal for London, New York City, Tokyo, Los Angeles, Dubai and Barcelona.
+
+![Weather app running in the terminal](image.png)
 
 ## Setup
 
@@ -22,13 +24,9 @@ You need Python 3 and your own free OpenWeather API key.
 python main.py
 ```
 
-<!-- Once the app works, add a screenshot of the table here. Check that your key is not visible in it. -->
-
 ## Problems
 
 | Message | Meaning |
 |---|---|
-| 401 | The key is wrong or not active yet |
-| 429 | Too many requests, so wait a minute and try again |
-
-<!-- Update this table to match the messages your app actually prints. -->
+| API key rejected | The key is wrong or not active yet |
+| unavailable | No internet, too many requests, or a problem at OpenWeather |
