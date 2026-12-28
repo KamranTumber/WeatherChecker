@@ -12,3 +12,4 @@ venv/
 .DS_Store
 Thumbs.db
 .vscode/
+weather_log.csv
