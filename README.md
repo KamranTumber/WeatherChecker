@@ -24,6 +24,9 @@ You need Python 3 and your own free OpenWeather API key.
 python main.py
 ```
 
+## Progress
+I'm saving the weather results for a week in order to get data, then I will use matplotlib to plot the data
+And then I might make it auto plot, but for now that's the plan.  
 ## Problems
 
 | Message | Meaning |
